@@ -1,0 +1,9 @@
+{
+	"name": "Asphyxiation",
+	"description": "A cool mod in the works",
+	"restart":false,
+	"runsGlobally": false,
+	"color": [0, 51, 102],
+	"discordRPC": "863222024192262205",
+	"iconFramerate": 10
+}
